@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordFall – Multiplayer Word Race</title>
+  <link rel="stylesheet" href="/static/game.css">
+</head>
+<body>
+  <div id="game-container">
+    <header>
+      <h1>WordFall</h1>
+      <div id="stats-bar">
+        <span>Score: <strong id="score-display">0</strong></span>
+        <span>Time: <strong id="timer-display">90</strong>s</span>
+        <span>Multiplier: <strong id="multiplier-display">1.0</strong>x</span>
+      </div>
+    </header>
+
+    <main>
+      <canvas id="game-canvas" width="600" height="400"></canvas>
+    </main>
+
+    <div id="game-over-overlay" class="hidden">
+      <div id="game-over-box">
+        <h2>Game Over!</h2>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <div id="highscore-form">
+          <label>Enter initials: <input type="text" id="initials-input" maxlength="3" pattern="[A-Za-z]{1,3}"></label>
+          <button id="submit-score-btn">Submit</button>
+        </div>
+        <div id="leaderboard">
+          <h3>Top 10</h3>
+          <ol id="leaderboard-list"></ol>
+        </div>
+        <button id="restart-btn">Play Again</button>
+      </div>
+    </div>
+
+    <div id="title-screen">
+      <h1>WordFall</h1>
+      <p>Race against the clock! Match falling letter tiles to build words and score big.</p>
+      <button id="start-btn">Start Game</button>
+    </div>
+  </div>
+
+  <script src="/static/game.js"></script>
+</body>
+</html>
